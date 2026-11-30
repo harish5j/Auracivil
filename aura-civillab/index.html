@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ec3237">
+<title>Aura Civillab | Material Testing Equipment for Civil Engineering</title>
+<meta name="description" content="Aura Civillab manufactures material testing equipment for concrete, cement, soil, aggregates, bitumen and asphalt.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/effects.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/3d.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body data-page="home">
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="site-header" id="top">
+  <div class="container nav">
+    <a href="#home" class="brand" aria-label="Aura Civillab home"><img src="assets/logo.png" alt="Aura Civillab logo" width="320" height="197" decoding="async"></a>
+    <nav id="nav-menu" class="nav-links" aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#company">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+    <a class="icon-btn" href="https://share.google/Rl21jN8Rs6Z9OwQzX" target="_blank" rel="noopener noreferrer" aria-label="Aura Civillab on Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">Be always in safe hands</p>
+      <h1 aria-label="Material testing equipment built for civil engineers"><span class="w" style="--i:0">Material</span> <span class="w" style="--i:1">testing</span> <span class="w" style="--i:2">equipment</span> <span class="w" style="--i:3">built</span> <span class="w" style="--i:4">for</span> <span class="hl"><span class="w" style="--i:5">civil</span> <span class="w" style="--i:6">engineers</span></span></h1>
+      <p class="lead">Aura is a manufacturer of material testing equipment for the construction industry, with over 15 years of experience. We offer solutions for on-site and laboratory tests on concrete, cement, mortar, bitumen, asphalt, soil, aggregates, rocks and steel.</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary" id="cta-catalog">Explore the catalogue <i class="fa-solid fa-arrow-down"></i></a>
+        <a href="#contact" class="btn btn-ghost">Request a quote</a>
+      </div>
+      <ul class="hero-points">
+        <li><i class="fa-solid fa-check"></i> Dedicated R&amp;D division</li>
+        <li><i class="fa-solid fa-check"></i> In-house calibration</li>
+        <li><i class="fa-solid fa-check"></i> After-sales &amp; annual maintenance</li>
+      </ul>
+    </div>
+    <div class="hero-img"><img src="assets/ctm-illustration.svg" alt="Aura digital compression testing machine" width="560" height="640" fetchpriority="high" decoding="async"></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT STRIP ============ -->
+<section class="about">
+  <div class="container about-grid">
+    <article class="ab-card"><span class="ab-num" aria-hidden="true">01</span><span class="ab-ico"><i class="fa-solid fa-bullseye"></i></span><h3>Our Mission</h3><p>To design and manufacture reliable products, and offer qualified technical services, becoming customers' preferred partner for material testing equipment.</p></article>
+    <article class="ab-card"><span class="ab-num" aria-hidden="true">02</span><span class="ab-ico"><i class="fa-solid fa-eye"></i></span><h3>Our Vision</h3><p>To stay committed to new developments in material testing, meeting new Standards, changing customer needs and new market challenges.</p></article>
+    <article class="ab-card"><span class="ab-num" aria-hidden="true">03</span><span class="ab-ico"><i class="fa-solid fa-users"></i></span><h3>Our Customers</h3><p>Educational entities, QC and geotechnical labs, road contractors, asphalt, concrete and cement manufacturers, construction companies and government authorities.</p></article>
+  </div>
+</section>
+
+<!-- ============ PRODUCT CATEGORIES ============ -->
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-head">
+      <h2>Product Catalogue</h2>
+      <p>Choose a category to see its equipment, or search by product name, model code or standard.</p>
+    </div>
+    <div class="search search-wide"><i class="fa-solid fa-magnifying-glass"></i><input id="search" type="search" placeholder="Search e.g. Vicat, SL-GT-056, IS 2720" aria-label="Search all products"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="cat-grid" id="category-grid"></div>
+    <div id="search-results" hidden></div>
+  </div>
+</section>
+
+<!-- ============ ABOUT THE COMPANY ============ -->
+<section class="section company" id="company">
+  <div class="container">
+    <div class="section-head">
+      <h2>About Aura Civillab</h2>
+      <p>A manufacturer of material testing equipment for the construction industry, with over 15 years of experience.</p>
+    </div>
+
+    <div class="co-grid">
+      <div class="co-text" data-rv>
+        <h3>Testing equipment you can rely on, from one manufacturer</h3>
+        <p>Aura Civillab designs and builds equipment for on-site and laboratory tests on concrete, cement, mortar, bitumen, asphalt, soil, aggregates, rocks and steel. Our dedicated R&amp;D division keeps every product in step with new Standards and changing customer needs.</p>
+        <p>From a single cube mould to a fully automatic compression testing machine, each product is backed by in-house calibration and after-sales support, so your lab keeps producing results you can trust.</p>
+        <ul class="co-points">
+          <li><i class="fa-solid fa-check"></i> Built in-house by our own engineers</li>
+          <li><i class="fa-solid fa-check"></i> Equipment made to meet the relevant IS, ASTM and BS standards</li>
+          <li><i class="fa-solid fa-check"></i> Offices in Coimbatore, Kochi and Chennai</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">Talk to our team <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="co-photos" data-rv="right" aria-hidden="true">
+        <figure class="ph ph1"><img src="assets/product-ctm-manual-electric.jpg" alt="" loading="lazy" decoding="async"></figure>
+        <figure class="ph ph2"><img src="assets/product-cube-mould.jpg" alt="" loading="lazy" decoding="async"></figure>
+        <figure class="ph ph3"><img src="assets/product-hot-air-oven.jpg" alt="" loading="lazy" decoding="async"></figure>
+        <span class="ph-badge"><i class="fa-solid fa-award"></i> 15+ years of experience</span>
+      </div>
+    </div>
+
+    <div class="stats" data-rv>
+      <div class="stat"><b data-count="15" data-suffix="+">0</b><span>Years of experience</span></div>
+      <div class="stat"><b data-count-products>0</b><span>Products in the catalogue</span></div>
+      <div class="stat"><b data-count="4">0</b><span>Testing categories</span></div>
+      <div class="stat"><b data-count="3">0</b><span>Offices across South India</span></div>
+    </div>
+
+    <div class="tests" data-rv aria-label="Materials we test">
+      <div class="tests-track">
+        <span>Concrete</span><span>Cement</span><span>Mortar</span><span>Bitumen</span><span>Asphalt</span><span>Soil</span><span>Aggregates</span><span>Rocks</span><span>Steel</span>
+        <span aria-hidden="true">Concrete</span><span aria-hidden="true">Cement</span><span aria-hidden="true">Mortar</span><span aria-hidden="true">Bitumen</span><span aria-hidden="true">Asphalt</span><span aria-hidden="true">Soil</span><span aria-hidden="true">Aggregates</span><span aria-hidden="true">Rocks</span><span aria-hidden="true">Steel</span>
+      </div>
+    </div>
+
+    <div class="section-head sub"><h3>What we offer</h3><p>Equipment and the services that keep it accurate.</p></div>
+    <div class="svc-grid">
+      <article class="svc-card" data-rv><span class="svc-ico"><i class="fa-solid fa-flask-vial"></i></span><h4>Testing equipment</h4><p>Machines, moulds and apparatus for concrete, cement, soil, aggregates, bitumen and asphalt, for the lab and the field.</p><a href="#products">Browse the catalogue <i class="fa-solid fa-arrow-right"></i></a></article>
+      <article class="svc-card" data-rv><span class="svc-ico"><i class="fa-solid fa-scale-balanced"></i></span><h4>In-house calibration</h4><p>Calibration done by our own team, so your equipment keeps reading true and your reports stay dependable.</p><a href="#contact">Ask about calibration <i class="fa-solid fa-arrow-right"></i></a></article>
+      <article class="svc-card" data-rv><span class="svc-ico"><i class="fa-solid fa-screwdriver-wrench"></i></span><h4>After-sales &amp; maintenance</h4><p>Support after delivery and annual maintenance, to keep every machine running at its best through the years.</p><a href="#contact">Plan maintenance <i class="fa-solid fa-arrow-right"></i></a></article>
+      <article class="svc-card" data-rv><span class="svc-ico"><i class="fa-solid fa-lightbulb"></i></span><h4>R&amp;D and technical advice</h4><p>A dedicated R&amp;D division and qualified technical staff who help you pick the right equipment for the test you need.</p><a href="#contact">Get advice <i class="fa-solid fa-arrow-right"></i></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOCATION ============ -->
+<section class="section alt" id="location">
+  <div class="container">
+    <div class="section-head"><h2>Visit Us</h2><p>Offices in Coimbatore, Kochi and Chennai.</p></div>
+    <div class="loc-grid">
+      <div class="branches">
+        <div class="branch"><h3><i class="fa-solid fa-location-dot"></i> Coimbatore</h3><p>#15 Indu Maanagar, Vilankurichy Road, Coimbatore - 641035.</p></div>
+        <div class="branch"><h3><i class="fa-solid fa-location-dot"></i> Kerala</h3><p>Door# 41/345A, Kunukkassery Building, Mullassery Canal Road, Ernakulam, Kochi - 682011.</p></div>
+        <div class="branch"><h3><i class="fa-solid fa-location-dot"></i> Chennai</h3><p>101, Pilliyar Kovil Street, Mannur Pettai Ration Shop Road, Ambattur - 600 053.</p></div>
+        <!-- TODO: replace the link below with your own Google Maps link if needed -->
+        <a class="btn btn-primary" href="https://share.google/Rl21jN8Rs6Z9OwQzX" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+      </div>
+      <div class="map">
+        <!-- Map shows the Coimbatore office. Swap the q= value or paste Google's "Embed a map" URL for an exact pin. -->
+        <iframe title="Aura Civillab location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Indu+Maanagar,+Vilankurichy+Road,+Coimbatore+641035&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT + INSTAGRAM ============ -->
+<section class="section" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="muted">Tell us the test you need to run and we will recommend the right equipment.</p>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-phone"></i> <a href="tel:+919790333349">+91 97903 33349</a></li>
+        <li><i class="fa-solid fa-envelope"></i> <a href="mailto:Jai@auralabtech.com">Jai@auralabtech.com</a></li>
+        <li><i class="fa-solid fa-globe"></i> <a href="https://www.auralabtech.com" target="_blank" rel="noopener noreferrer">www.auralabtech.com</a></li>
+      </ul>
+    </div>
+    <div class="insta">
+      <i class="fa-brands fa-instagram"></i>
+      <h3>Follow Us on Instagram</h3>
+      <p>See our latest machines, installations and lab setups.</p>
+      <a class="btn btn-light" href="https://share.google/Rl21jN8Rs6Z9OwQzX" target="_blank" rel="noopener noreferrer">Visit our profile</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div><img src="assets/logo.png" alt="Aura Civillab" class="footer-logo" width="320" height="197" loading="lazy" decoding="async"><p>Be always in safe hands.</p></div>
+    <div><h4>Categories</h4><ul id="footer-cats"></ul></div>
+    <div><h4>Address</h4><p>#15 Indu Maanagar, Vilankurichy Road, Coimbatore - 641035</p>
+      <p><a href="https://share.google/Rl21jN8Rs6Z9OwQzX" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a></p></div>
+  </div>
+  <p class="copy">&copy; <span id="year"></span> Aura Civillab. All rights reserved.</p>
+</footer>
+
+<!-- ============ DETAILS MODAL ============ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="modal-close" id="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    <img id="m-img" alt="">
+    <span class="badge" id="m-cat"></span>
+    <h3 id="m-title"></h3>
+    <p class="code" id="m-code"></p>
+    <p id="m-std" class="std"></p>
+    <p id="m-desc"></p>
+    <a class="btn btn-primary" id="m-quote" href="#contact">Request a quote</a>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/3d.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
